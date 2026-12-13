@@ -1,0 +1,59 @@
+{
+  "pack_version": 1,
+  "specs": [],
+  "geometry": [
+    {
+      "id": "g2a23cbb9dc9f",
+      "fingerprint": "07e39e97119280a8",
+      "media": "pdf",
+      "kind": "bank_savings",
+      "columns": [
+        {
+          "field": "date",
+          "x0": 59.56,
+          "x1": 100.027,
+          "label": "date"
+        },
+        {
+          "field": "description",
+          "x0": 125.58,
+          "x1": 265.21599999999995,
+          "label": "description"
+        },
+        {
+          "field": "debit",
+          "x0": 353.14,
+          "x1": 382.338,
+          "label": "debit"
+        },
+        {
+          "field": "credit",
+          "x0": 448.01,
+          "x1": 469.416,
+          "label": "credit"
+        },
+        {
+          "field": "balance",
+          "x0": 527.31,
+          "x1": 556.5,
+          "label": "balance"
+        }
+      ],
+      "header_labels": [
+        "date",
+        "narration",
+        "debit",
+        "amount",
+        "credit",
+        "amount",
+        "balance"
+      ],
+      "date_order": "DMY",
+      "wrap": "nearest",
+      "proof_labels": {
+        "opening_balance": "Opening Balance",
+        "closing_balance": "Closing Balance"
+      }
+    }
+  ]
+}
